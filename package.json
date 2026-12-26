@@ -1,0 +1,23 @@
+{
+  "name": "aws-builder-lab",
+  "version": "1.0.0",
+  "description": "Node.js + Express + EJS (MVC) app for AWS Elastic Beanstalk",
+  "main": "app.js",
+  "private": true,
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "node --test",
+    "zip": "node scripts/package.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.1"
+  }
+}

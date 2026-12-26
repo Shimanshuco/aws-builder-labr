@@ -1,0 +1,8 @@
+<%- include("partials/header") %>
+<h1>Application status</h1>
+<table>
+  <% Object.entries(status).forEach(([key, value]) => { %>
+    <tr><th scope="row"><%= key %></th><td><%= value %></td></tr>
+  <% }) %>
+</table>
+<%- include("partials/footer") %>

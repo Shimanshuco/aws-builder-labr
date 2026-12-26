@@ -1,0 +1,10 @@
+<%- include("partials/header") %>
+<h1>From Learning to Deployment</h1>
+<p class="message"><%= message %></p>
+<h2>How a request reaches this app</h2>
+<ol class="flow">
+  <% steps.forEach(([name, text]) => { %>
+    <li><b><%= name %></b><span><%= text %></span></li>
+  <% }) %>
+</ol>
+<%- include("partials/footer") %>
